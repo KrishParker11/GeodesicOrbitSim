@@ -115,3 +115,9 @@ Open to ideas, improvements, and discussions related to computational physics an
 
 - Matter tells spacetime how to curve.
   Spacetime tells matter how to move.
+
+ ##  Current Progress
+
+- Implemented Newtonian orbital simulation
+- Visualized circular, elliptical, and escape trajectories
+- Built using Python and matplotlib
